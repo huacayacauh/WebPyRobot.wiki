@@ -15,6 +15,7 @@ Encadrants:
 - Stefano FACCHINI
 
 #Informations techniques
-##Thechnologie utilisé:
+##Thechnologie/Software utilisé:
 - Python, HTML, CSS, JavaScript, JQuery, SQLite
 - Pip, Django, Pillow, CodeMirror, Materialize, ExCanvas
+- Trello, Balsamiq Mockup, StarUML
