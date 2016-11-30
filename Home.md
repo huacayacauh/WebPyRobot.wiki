@@ -30,11 +30,12 @@ cd WebPyRobot
 ```
 Installer les dépendences nécessaire au projet :
 ```
-./WebPyRobot/init.sh
+cd WebPyRobot
+./init.sh
 ```
 Lancer le serveur :
 ```
-./WebPyRobot/init.sh
+./init.sh
 ```
 Créer un SuperUser SQL :
 ```
