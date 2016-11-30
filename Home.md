@@ -35,7 +35,7 @@ cd WebPyRobot
 ```
 Lancer le serveur :
 ```
-./init.sh
+./run.sh
 ```
 Créer un SuperUser SQL :
 ```
