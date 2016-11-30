@@ -55,6 +55,24 @@ Créer un SuperUser SQL :
 1. Dans la Boutique avec l'argent gagner en combattant acheter des équipements pour les tanks
 2. Dans Inventaire modifier l'équipement de votre tank
 
+### Structure
+- /Mock-Up - Design HTML/CSS/JS du site
+- /WebPyRobot - Dossier du serveur web Django
+- /WebPyRobot/WebPyRobot - Dossier des configs de Django
+- /WebPyRobot/backend - Dossier possédant les pages et les intéraction
+- /WebPyRobot/init.sh - Permet d'initialiser django pour le projet
+- /WebPyRobot/manage.py - Permet de lancer des commandes Django
+- /WebPyRobot/run.sh - Permet de lancer le serveur web
+
+### TODO
+- Gestion Arbre de compétences
+- Tutoriel
+- Arbre de Recherche
+- System Exp tank (level)
+- Notification combat
+- Galerie d'images items
+- Historique combat
+
 ##Thechnologie/Software utilisé:
 - Python, HTML, CSS, JavaScript, JQuery, SQLite
 - Pip, Django, Pillow, CodeMirror, Materialize, ExCanvas
