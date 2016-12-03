@@ -93,13 +93,7 @@ Ce fichier calcul aussi la taille que doit prendre la map et les éléments en f
 Ce fichier défini aussi en combien de temps notre map est rechargée et tout les combiens nous avançons dans l'animation de nos joueur. Par défaut notre map se recharge toute les 60 microsecondes et l’animation avance toute les 400 microseconde. 
 
 
-
-
 ##Différentes classes déjà crée
-
-
-Comme fichier situer dans /js/classes nous avons créer 3 types d’affichages 
-
 
 ###Players.js
 Ce fichier représente un tank 
