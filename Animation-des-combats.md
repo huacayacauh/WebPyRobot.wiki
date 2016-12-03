@@ -44,7 +44,7 @@ Pour définir la hauteur de la map nous prenom la taille du tableau ground
       -Dans un second temps il définit aussi quel parti du tileset utilisé. Il s’agit du dessin de la map. 
 
 
-  ###Sprites
+###Sprites
 
 
 Les sprites correspond au image qui sont utilisés par nos élément du jeux.
@@ -111,10 +111,21 @@ Il défini les méthode move shoot, dead et draw
 
 
 ###Map.js
-Ce fichier représente la mpa 
+Ce fichier représente la map 
 Il possède plusieur tableau d’élément à afficher ici nous avons les joueurs les balles si il y a un tir et les oiseaux. Si nous voulons voir un élément sur notre map nous devons l’ajouter dans le tableau correspondant 
 Pour cela il possède 3 méthodes addPlayer,addBird,addBullet
 Une fois qu'un joueur une balle ou un oiseau a fini son animation est dois disparaître sa méthode draw dois renvoyer false et notre map l’enlèvera de son tableau d’élément à afficher. 
+
+###Bullet.js
+Ce fichier représente une balle tirée par un char
+Il gère aussi l’animation du tank qu’il touche. 
+
+
+###Bird.js
+Ce fichier représente un oiseau. 
+L’oiseau a juste un burt décoratif et passe uniquement sur la map puis disparait.
+
+
 
 
 
