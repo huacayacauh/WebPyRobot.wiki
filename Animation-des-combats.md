@@ -15,14 +15,13 @@ Pour nos utilisateurs sur internet explorer qui ne connaisse pas le canva nous u
 https://github.com/arv/explorercanvasa
 
 
-##arboressence 
+##Arboressence 
 
-
-js
-classes
-maps
-sprites
-tilesets
+* js
+ classes
+* maps
+* sprites
+* tilesets
 
 
 ###JS
