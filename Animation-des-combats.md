@@ -95,7 +95,7 @@ Ce fichier défini aussi en combien de temps notre map est rechargée et tout le
 
 
 
-##Différentes classes déjà créer 
+##Différentes classes déjà crée
 
 
 Comme fichier situer dans /js/classes nous avons créer 3 types d’affichages 
