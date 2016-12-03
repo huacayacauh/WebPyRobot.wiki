@@ -18,7 +18,7 @@ https://github.com/arv/explorercanvasa
 ##Arboressence 
 
 * js
-**classes
+* js/classes
 * maps
 * sprites
 * tilesets
