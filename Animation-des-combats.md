@@ -30,7 +30,7 @@ Dans le dossier js se trouve le code mainAnimation.js qui permet de coordonner c
 
 
 ###Tileset 
-     Le dossier tileset contient toutes nos images tileset. Un tileset est une sorte de collage d’image de taille 32/32 la taille est défini dans le fichier Map.js situé dans /js/classes. 
+Le dossier tileset contient toutes nos images tileset. Un tileset est une sorte de collage d’image de taille 32/32 la taille est défini dans le fichier Map.js situé dans /js/classes. 
 
 
 ###Maps 
