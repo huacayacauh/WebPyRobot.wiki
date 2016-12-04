@@ -42,8 +42,8 @@ Créer un SuperUser SQL :
 ./manage.py createsuperuser
 ```
 
-## Manuel d'utilisation
-# Utilisation de Base
+# Manuel d'utilisation
+## Utilisation de Base
 1. S'inscrire
 2. Se connecter
 3. Aller dans Editeur et coder son IA en Python
@@ -52,11 +52,11 @@ Créer un SuperUser SQL :
 6. Sur la page d'accueil cliquer sur Battle pour lancer un combat
 7. Si votre IA est près à vous rapporter de l'argent, activer l'Agression mode pour combattre pendant votre absence.
 
-# Améliorer son Tank
+## Améliorer son Tank
 1. Dans la Boutique avec l'argent gagner en combattant acheter des équipements pour les tanks
 2. Dans Inventaire modifier l'équipement de votre tank
 
-### Structure
+# Structure
 - /Mock-Up - Design HTML/CSS/JS du site
 - /WebPyRobot - Dossier du serveur web Django
 - /WebPyRobot/WebPyRobot - Dossier des configs de Django
@@ -65,7 +65,7 @@ Créer un SuperUser SQL :
 - /WebPyRobot/manage.py - Permet de lancer des commandes Django
 - /WebPyRobot/run.sh - Permet de lancer le serveur web
 
-### TODO
+# TODO
 - Gestion Arbre de compétences
 - Tutoriel
 - Arbre de Recherche
@@ -74,7 +74,7 @@ Créer un SuperUser SQL :
 - Galerie d'images items
 - Historique combat
 
-##Thechnologie/Software utilisé:
+#Thechnologie/Software utilisé:
 - Python, HTML, CSS, JavaScript, JQuery, SQLite
 - Pip, Django, Pillow, CodeMirror, Materialize, ExCanvas
 - Trello, Balsamiq Mockup, StarUML
