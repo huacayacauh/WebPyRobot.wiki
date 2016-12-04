@@ -1,12 +1,12 @@
-# Site Web
+﻿# Site Web
 ### L'index
 Arrivé sur la page d'index, l'utilisateur peut, soit se connecter, soit s'inscrire.
-Pour pouvoir s'inscrire, il doit se munir d'un pseudo, d'un email ainsi que de son mot de passe.
-Le mot de passe doit convenir à la norme fixé par Django.
+Pour pouvoir s'inscrire, il doit se munir d'un pseudo, d'un émail ainsi que de son mot de passe.
+Le mot de passe doit convenir à la norme fixée par Django.
 Après l'inscription, il peut se connecter avec son pseudo et son mot de passe.
 
 ### L'accueil
-Arrivé sur sa page [d'accueil](https://github.com/Xawirses/WebPyRobot/wiki/Quelques-images), l'utilisateur a accès à un résumer de ses informations.
+Arrivé sur sa page [d'accueil](https://github.com/Xawirses/WebPyRobot/wiki/Quelques-images), l'utilisateur a accès à un résumé de ses informations.
 
 Un navigateur en haut qui permet d'avoir accès à plusieurs fonctionnalités. 
 Le montant d'argent que l'utilisateur possède, Le pseudo de l'utilisateur, et deux boutons.
@@ -50,7 +50,7 @@ self.moveTank(enemypos)
 # Shoot the enemy Gracefuly
 self.shoot()
 ```
-Cette IA basique permet de récupérer l'id de l'enemy, puis sa position, puis de se déplacer vers lui et de finir par tirer.
+Cette IA basique permet de récupérer l'identifiant de l’ennemie, puis sa position, puis de se déplacer vers lui et de finir par tirer.
 
 ### L'inventaire
 La page inventaire permet de s'équiper des différentes pièces de son tank.
