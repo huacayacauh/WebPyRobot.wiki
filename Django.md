@@ -1,4 +1,4 @@
-**/!\ Cette documentation ne remplace en aucun cas celle de [Django](https://docs.djangoproject.com/en/1.10/) /!\**  
+﻿**/!\ Cette documentation ne remplace en aucun cas celle de [Django](https://docs.djangoproject.com/en/1.10/) /!\**  
 Elle en illustre seulement notre usage.
 # Architecture
 
@@ -33,9 +33,9 @@ le site grâce au fichier _/WebPyRobot/WebPyRobot/urls.py_ qui représente
 l'arborescence de tout le site. Cette hiérarchisation permet de déplacer toute
 l'application sans modifier son comportement interne en cas de changement d'url.
 
-Chaque expressions est rattachée à une action et à un nom. Les actions sont
+Chaques expressions est rattachée à une action et à un nom. Les actions sont
 représentées sous la forme de fonctions dans le contrôleur (voir chapitre suivant).
-Les nom quand à eux servent à faire des résolutions dynamiques entre noms et 
+Les noms quant à eux servent à faire des résolutions dynamiques entre noms et 
 adresses réelles.
 
 # Les contrôleurs/vues
@@ -44,12 +44,12 @@ s’appelle `view.py` car ils ne correspondent qu'a une seule entité.
 
 Chaque vue est responsable de faire une des deux choses suivantes: retourner un
 objet HttpResponse contenant le contenu de la page demandée, ou lever une 
-exception, comme par exemple Http404.Nous avons utilisé le système de gabarits de 
+exception, par exemple Http404.Nous avons utilisé le système de gabarits de 
 Django pour séparer le style du code Python en créant des gabarits que les vues pourront utiliser.
 
 Un répertoire nommé _/WebPyRobot/backend/templates_ ce trouve dans notre
 application. C’est là que Django recherche les gabarits. Ce dossier contient donc
-toute les "sources" que verra l'utilisateur (image, html, css, js, etc ...).
+toute les "sources" que verra l'utilisateur (image, html, css, js, etc.).
 Pour une représentation plus traditionnelle du MVC: _templates_ représente les vues
 et _view.py_ représente les contrôleurs.
 
@@ -67,5 +67,5 @@ fondamentalement qu’un historique que Django peut parcourir pour mettre à jou
 schéma de la base de données pour qu’il corresponde aux modèles actuels.
 
 Les modèles ce trouve dans le fichier _/WebPyRobot/backend/models.py_.
-Le modèles `UserProfile` étant le modèle d'authentification de Django pour ajouter
-des information seulement nécessaire dans l'application.
+Le modèle `UserProfile` étant le modèle d'authentification de Django pour ajouter
+des informations seulement nécessaire dans l'application.

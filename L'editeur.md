@@ -1,4 +1,4 @@
-# CodeMirror
+﻿# CodeMirror
 
 Pour l'édition des codes utilisateur nous avons utilisé [CodeMirror](https://github.com/codemirror/CodeMirror)
 , spécialisé dans l’édition de code il permet une intégration complète des fonctionnalités
@@ -6,7 +6,7 @@ de tout bon IDE: fermeture automatique des caractères de contrôles, indentatio
 
 ## Fonctionnement
 
-Les fichiers principaux de CodeMirror ce trouve dans _/WebPyRobot/backend/static/codemirror/*_ .
+Les fichiers principaux de CodeMirror ce trouve dans _/WebPyRobot/backend/static/codemirror/*_.
 Ce dossier contient les dépendances de l'éditeur ainsi que les points d'entrées (codemirror{.js,.css}).
 
 ## La Vue
@@ -20,7 +20,7 @@ ou envoie le code de l'utilisateur au template si la méthode est 'GET'.
 La page _/WebPyRobot/backend/templates/backend/editeur.html_ contient un simple formulaire
 qui va recueillir le programme de l'utilisateur. Le champs `textarea` va être recouvert par
 CodeMirror. Pour son bon fonctionnement il faut inclure les fichiers _js_ et _css_ mais aussi
-les composants de l'éditeur que l'on veut utiliser (mathBraket, python, etc...)
+les composants de l'éditeur que l'on veut utiliser (matchBraket, python, etc.)
 
 
 ## Le script Js
