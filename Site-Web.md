@@ -1,13 +1,13 @@
-# Site Web 
-
+# Site Web
 ### L'index
 Arrivé sur la page d'index, l'utilisateur peut, soit se connecter, soit s'inscrire.
 Pour pouvoir s'inscrire, il doit se munir d'un pseudo, d'un email ainsi que de son mot de passe.
-Le mot de passe doit convenir au norme fixé par Django.
+Le mot de passe doit convenir à la norme fixé par Django.
 Après l'inscription, il peut se connecter avec son pseudo et son mot de passe.
 
 ### L'accueil
-Arrivé sur sa page d'accueil, l'utilisateur a accès à un résumer de ses informations.(voir catégorie 'quelques images')
+Arrivé sur sa page [d'accueil](https://github.com/Xawirses/WebPyRobot/wiki/Quelques-images), l'utilisateur a accès à un résumer de ses informations.
+
 Un navigateur en haut qui permet d'avoir accès à plusieurs fonctionnalités. 
 Le montant d'argent que l'utilisateur possède, Le pseudo de l'utilisateur, et deux boutons.
 Le premier sert à modifier ses informations personnelles, et le second permet de se déconnecter.
@@ -25,7 +25,7 @@ La barre de navigation sur la droite sert à naviguer entre les pages:
 * l'aide
 
 ### La boutique
-La boutique permet à l'utilisateur d'acheter des équipements pour pouvoir améliorer son tank.
+La [boutique](https://github.com/Xawirses/WebPyRobot/wiki/Quelques-images#boutique) permet à l'utilisateur d'acheter des équipements pour pouvoir améliorer son tank.
 #### Les Canons
 Le canon permet de faire plus de dégâts au tank adverse.
 Certains canons ont besoin de plus de points d'action pour s’exécuter.
@@ -48,15 +48,18 @@ enemypos = self.getPosition(enemy)
 # Move foward to the enemy
 self.moveTank(enemypos)
 # Shoot the enemy Gracefuly
-self.shoot()"
+self.shoot()
 ```
+Cette IA basique permet de récupérer l'id de l'enemy, puis sa position, puis de se déplacer vers lui et de finir par tirer.
+
 ### L'inventaire
 La page inventaire permet de s'équiper des différentes pièces de son tank.
 
 ### Aide
 La page d'aide permet de rediriger vers la page de documentation, qui contient toutes les fonctions qu'offrent les tanks.
 
-##Toujours en Construction
-- [ ] Gestion des changements d'informations
-- [ ] Gestion des changements d'informations
-- [ ] Gestion des changements d'informations
+## Le CSS
+
+#### Materialize
+Tout le site a été crée avec le framework [Materialize](http://materializecss.com/).
+De plus le site est responsive Mobile et Tablette.
